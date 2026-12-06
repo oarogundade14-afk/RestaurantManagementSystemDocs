@@ -1,7 +1,6 @@
 # Restaurant Management System: Documentation
 
-Documentations for a group restaurant management system project,
-created by Olamiposi Arogundade and Harold.
+Documentation for a group restaurant management system project, created by Olamiposi Arogundade and Harold. The original repository is locked under the team leader's account. I asked for direct permission before uploading the documentation that Harold and I created to a new repository on my new account, because my old school account was OAROG3.
 
 ## Contents
 - [User Manual](USERMANUAL.md)

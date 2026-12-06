@@ -1,6 +1,6 @@
 # Restaurant Management System: Documentation
 
-Documentation for a group restaurant management system project,
+Documentations for a group restaurant management system project,
 created by Olamiposi Arogundade and Harold.
 
 ## Contents
@@ -8,10 +8,10 @@ created by Olamiposi Arogundade and Harold.
 - [Installation Guide](InstallDocumentation.md)
 - [Programmer Manual](ProgrammerManual.md)
 - [Configuration Management](ConfigurationManagement.md)
-- [Proof of Work](ProofOfWork/)
+- [Proof of Work (Screenshots of the orignal repo)](ProofOfWork/)
 
 ## About the Project
 [1–2 sentences: what the system does and the tech used]
 
 ## My Contributions
-- [Document or section you wrote]
+ I worked on each document, explaining the relevant details and checking for any grammar errors Harold and I may have made throughout the project.
